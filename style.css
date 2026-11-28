@@ -501,14 +501,12 @@ figure video {
   list-style: none;
 }
 
-.rows,
-.entries .row {
+.rows {
   font-size: 1rem;
   color: var(--ink-2);
 }
 
-.rows li,
-.entries .row {
+.rows li {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
@@ -521,10 +519,26 @@ figure video {
   font-variant-numeric: tabular-nums;
 }
 
-/* A publication's status row: the expected date drops below the journal when they don't fit side by side */
-.entries .row {
+/* Publications: the expected date sits at the right, centered on the whole entry, and drops below it when there isn't room */
+.pubs > li {
+  display: flex;
   flex-wrap: wrap;
-  row-gap: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 20px;
+}
+
+.pubs > li > div {
+  flex: 1 1 18rem;
+}
+
+.pubs .status {
+  font-size: 1rem;
+  color: var(--ink-2);
+}
+
+.pubs .when {
+  font-size: 1rem;
 }
 
 /* Honors: rows at body size */
