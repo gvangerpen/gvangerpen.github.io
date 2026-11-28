@@ -1,0 +1,359 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Grant Van Gerpen</title>
+  <meta name="description" content="Grant Van Gerpen uses GRMHD simulations to study how black holes launch relativistic jets. Physics and mathematics at Georgia Tech; Caltech SURF Fellow, 2026.">
+  <meta name="author" content="Grant Van Gerpen">
+  <meta name="theme-color" content="#ffffff">
+
+  <link rel="canonical" href="https://gvangerpen.github.io/">
+
+  <!-- Link previews (iMessage, Slack, email) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gvangerpen.github.io/">
+  <meta property="og:title" content="Grant Van Gerpen">
+  <meta property="og:description" content="GRMHD simulations of black hole accretion and relativistic jets. Physics and mathematics at Georgia Tech.">
+  <meta property="og:image" content="https://gvangerpen.github.io/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=Source+Serif+4:opsz,wght@8..60,600&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <!-- For search engines: who this page is about -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Grant Van Gerpen",
+    "url": "https://gvangerpen.github.io/",
+    "image": "https://gvangerpen.github.io/images/headshot.jpg",
+    "jobTitle": "Undergraduate researcher in theoretical and computational astrophysics",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Georgia Institute of Technology" },
+    "knowsAbout": ["Black hole accretion", "Relativistic jets", "General relativistic magnetohydrodynamics", "High-performance computing"],
+    "sameAs": ["https://orcid.org/0009-0000-5266-5002"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ===================== Masthead: simulation image, with the profile card at its top left ===================== -->
+  <div class="masthead-wrap">
+    <picture class="masthead">
+      <source media="(max-width: 640px)" type="image/webp" srcset="images/hero-tall-800.webp 800w, images/hero-tall-1200.webp 1200w" sizes="100vw">
+      <source media="(max-width: 640px)" srcset="images/hero-tall-800.jpg 800w, images/hero-tall-1200.jpg 1200w" sizes="100vw">
+      <source type="image/webp" srcset="images/hero-wide-1600.webp 1600w, images/hero-wide-2400.webp 2400w, images/hero-wide-3200.webp 3200w" sizes="100vw">
+      <img src="images/hero-wide-2400.jpg" srcset="images/hero-wide-1600.jpg 1600w, images/hero-wide-2400.jpg 2400w, images/hero-wide-3200.jpg 3200w" sizes="100vw" width="2400" height="960" fetchpriority="high" alt="Slice through a black hole simulation: two narrow, dark channels, the jets, run outward from a bright center of dense gas through turbulent purple surroundings.">
+    </picture>
+    <div class="masthead-inner">
+      <!-- Section links: top right of the image (across its top on phones) -->
+      <nav class="site-nav" aria-label="Sections">
+        <a href="#jets">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#talks">Talks</a>
+        <a href="#contact">Contact</a>
+        <a href="cv.pdf">CV</a>
+      </nav>
+      <!-- Profile card -->
+      <header class="profile">
+        <picture>
+          <source type="image/webp" srcset="images/headshot.webp">
+          <img class="photo" src="images/headshot.jpg" width="150" height="150" alt="Headshot of Grant Van Gerpen">
+        </picture>
+        <h1>Grant Van Gerpen</h1>
+        <p class="role">Physics &amp; Mathematics<br>Georgia Tech, Class of 2027<br>Caltech SURF Fellow, 2026</p>
+        <ul class="links">
+          <li>
+            <a href="mailto:ggerpen3@gatech.edu">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+              ggerpen3@gatech.edu
+            </a>
+          </li>
+          <li>
+            <a href="mailto:grantvangerpen@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+              grantvangerpen@gmail.com
+            </a>
+          </li>
+          <li>
+            <a href="cv.pdf">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/><path d="M10 13h6M10 17h6"/></svg>
+              CV (PDF)
+            </a>
+          </li>
+          <li>
+            <a href="https://orcid.org/0009-0000-5266-5002">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><path d="M7.25 10.5v6M7.25 7.6v.01"/><path d="M10.25 7.5h2.1a4.5 4.5 0 0 1 0 9h-2.1z"/></svg>
+              ORCID
+            </a>
+          </li>
+        </ul>
+      </header>
+    </div>
+  </div>
+
+  <div class="page">
+
+    <main id="main">
+
+      <!-- ===================== Caption for the masthead image ===================== -->
+      <p class="masthead-caption">Above: gas density in a slice through my magnetically arrested (MAD) simulation of an M87-like black hole, the same snapshot as the first figure below. The two jets run outward from the black hole through dark, low-density channels, and the densest gas (bright) is the accretion flow around it.</p>
+
+      <!-- ===================== About ===================== -->
+      <section id="about">
+        <h2>About Me</h2>
+        <p>I'm a senior at Georgia Tech studying physics and mathematics. I use general relativistic magnetohydrodynamic (GRMHD) simulations to study how black holes launch relativistic jets and why those jets vary. I work with <a href="https://www.matthewliska.com">Matthew Liska</a> and Christopher Bambic at Georgia Tech, and in summer 2026 I worked with <a href="https://comp-relastro.caltech.edu">Elias Most</a> at Caltech as a SURF Fellow. I plan to pursue a PhD in theoretical and computational astrophysics.</p>
+        <p>I also founded and run Georgia Tech's Undergraduate Physics Journal Club, where undergraduates meet each week to discuss papers and present research. Away from physics, I climb, and I manage Georgia Tech's climbing wall.</p>
+      </section>
+
+      <!-- ===================== Research 1: M87* jet ===================== -->
+      <section id="jets">
+        <p class="eyebrow">Georgia Tech · 2025–present</p>
+        <h2>Does the jet of M87* precess or wobble?</h2>
+        <figure>
+          <a href="images/jet-slices-2400.webp" title="Open full size"><picture>
+            <source type="image/webp" srcset="images/jet-slices-800.webp 800w, images/jet-slices-1400.webp 1400w" sizes="(min-width: 880px) 704px, calc(100vw - 40px)">
+            <img src="images/jet-slices-1400.jpg" srcset="images/jet-slices-800.jpg 800w, images/jet-slices-1400.jpg 1400w" sizes="(min-width: 880px) 704px, calc(100vw - 40px)" width="1400" height="1008" loading="lazy" alt="Three side-by-side slices of a simulated jet rising 3200 gravitational radii from a black hole, showing gas density, magnetic energy density and Lorentz factor. The jet is a narrow, wiggling column of thin, strongly magnetized gas that speeds up with distance.">
+          </picture></a>
+          <figcaption>The approaching jet in my magnetically arrested (MAD) simulation, out to 3200 gravitational radii (r<sub>g</sub>) from the black hole, in a slice through its spin axis. Left to right: gas density, magnetic energy density (b<sup>2</sup>) and Lorentz factor. White contours mark the edges of the jet (solid) and of its more strongly magnetized spine (dashed), and gray ticks on the frames mark the range of distances where I measure the jet's direction. In the middle panel, thin lines outline the adaptive-mesh blocks, and the inset magnifies the jet's edge to show individual cells, about 4&nbsp;r<sub>g</sub> across.</figcaption>
+        </figure>
+        <p>Radio observations show the base of M87*'s jet swinging back and forth with a period of about 11 years, which has been interpreted as precession driven by a tilted accretion disk (<a href="https://ui.adsabs.harvard.edu/abs/2023Natur.621..711C">Cui et al. 2023</a>). Using H-AMR (<a href="https://ui.adsabs.harvard.edu/abs/2022ApJS..263...26L">Liska et al. 2022</a>) with hundreds of GPUs on the Aurora supercomputer, I ran two 3D GRMHD simulations of M87-like systems with different amounts of magnetic flux, concentrating resolution in the jets. The larger one reaches about 1.2 billion cells.</p>
+        <figure>
+          <a href="images/funnels-2400.webp" title="Open full size"><picture>
+            <source type="image/webp" srcset="images/funnels-800.webp 800w, images/funnels-1400.webp 1400w" sizes="(min-width: 880px) 704px, calc(100vw - 40px)">
+            <img src="images/funnels-1400.jpg" srcset="images/funnels-800.jpg 800w, images/funnels-1400.jpg 1400w" sizes="(min-width: 880px) 704px, calc(100vw - 40px)" width="1400" height="725" loading="lazy" alt="Eight square slices of gas density around the black hole, with magnetic field lines, in two rows of four snapshots. In the top row, dark low-density funnels above and below the black hole stay wide; in the bottom row they start narrow and widen over time.">
+          </picture></a>
+          <figcaption>Gas density and magnetic field lines (gray) within 50&nbsp;r<sub>g</sub> of the black hole in both simulations, at four times spanning about 230 years for M87. Top: the magnetically arrested (MAD) run. Bottom: the run that starts with less flux (initially SANE). Its low-density funnels, which the jets fill, widen over time until they look like those in the top row.</figcaption>
+        </figure>
+        <p>To analyze the simulations' petabyte-scale output, I wrote an MPI-parallel pipeline for Oak Ridge National Laboratory's analysis clusters (first Andes, now Riker) that builds mock radio images of the jets and tracks the accretion rate, magnetic flux and jet power over time. I measure the jet's direction in these images the same way it is measured in the radio data, to test whether a jet can produce this signal without precessing. This is my first-author paper with Christopher Bambic and Matthew Liska, now in preparation.</p>
+        <figure class="toy" id="toy">
+          <div class="toy-sky">
+            <canvas id="toy-jet" aria-hidden="true"></canvas>
+            <div class="toy-overlay" aria-hidden="true">
+              <span class="readout" id="toy-readout">ΔPA +0.0°</span>
+              <span>Toy model</span>
+            </div>
+          </div>
+          <div class="toy-chart">
+            <p class="toy-chart-title">Jet position angle relative to its average, last 22 years</p>
+            <canvas id="toy-trace" role="img" aria-label="Toy model trace of the jet's position angle over the last 22 years in precession mode: a regular 11-year cycle between about plus and minus 7 degrees."></canvas>
+          </div>
+          <div class="toy-controls">
+            <div class="seg" role="group" aria-label="Model">
+              <button type="button" data-mode="precess" aria-pressed="true">Precession</button>
+              <button type="button" data-mode="wobble" aria-pressed="false">Red-noise wobble</button>
+            </div>
+            <button type="button" class="toy-play" id="toy-play">Pause</button>
+          </div>
+          <figcaption>Toy model, not simulation data. In precession mode the jet swings with a fixed 11-year period. In wobble mode its direction drifts at random, dominated by slow changes. Over a window as long as the radio record, the wobble sometimes looks like a regular cycle, which is why telling the two apart takes care. Point at the plot to read off the angle at any time.</figcaption>
+        </figure>
+      </section>
+
+      <!-- ===================== Research 2: time dilation ===================== -->
+      <section id="time-dilation">
+        <p class="eyebrow">Caltech SURF · Summer 2026</p>
+        <h2>Time dilation for moving black holes</h2>
+        <figure>
+          <video data-autoplay src="media/time-dilation-bhl.mp4" poster="media/time-dilation-bhl-poster.jpg" width="960" height="506" muted loop playsinline controls preload="none" aria-label="Movie of two black hole accretion simulations side by side, without and with time dilation. In both, dark outflows stream away from the black hole as gas flows past it."></video>
+          <figcaption>Bondi–Hoyle–Lyttleton accretion onto a black hole moving at 0.2c through surrounding gas, simulated without time dilation (left) and with it (right). Inside the red circle, which grows and shrinks between 1 and 50&nbsp;r<sub>g</sub> every 707&nbsp;r<sub>g</sub>/c, the gas evolves more slowly. The dashed circle marks the Bondi–Hoyle–Lyttleton radius, 50&nbsp;r<sub>g</sub>.</figcaption>
+        </figure>
+        <p>Gas moves fastest right next to a black hole, and that region sets the time step for the whole simulation. With Elias Most, I developed time-dilation methods in H-AMR (<a href="https://ui.adsabs.harvard.edu/abs/2022ApJS..263...26L">Liska et al. 2022</a>) that slow the fluid's evolution near the black hole. The rest of the grid can then take much larger time steps while the time-averaged accretion flow stays the same.</p>
+        <figure>
+          <video data-autoplay src="media/time-dilation-binary.mp4" poster="media/time-dilation-binary-poster.jpg" width="960" height="510" muted loop playsinline controls preload="none" aria-label="Movie of gas around a pair of orbiting black holes, from two runs side by side, without and with time dilation around one hole."></video>
+          <figcaption>Bondi accretion onto a binary black hole, shown in its center-of-mass frame as both holes orbit. The two runs are identical except for time dilation, which is off on the left and on around the primary hole on the right (inside the red circle). The white arrow shows the primary's motion, about 0.11c.</figcaption>
+        </figure>
+        <p>I tested the method on magnetized Bondi–Hoyle–Lyttleton accretion and extended it to moving and orbiting black holes using time-dependent boosts and comoving coordinates, with binary black hole accretion in mind. Some configurations allow theoretical speedups of about 15×. A paper with Elias Most is in preparation.</p>
+      </section>
+
+      <!-- ===================== Research 3: ray tracing (planned) ===================== -->
+      <section id="ray-tracing">
+        <p class="eyebrow">Planned</p>
+        <h2>Next: ray tracing M87's limb-brightened jet</h2>
+        <figure>
+          <a href="images/jet-profiles-1400.png" title="Open full size"><picture>
+            <source type="image/webp" srcset="images/jet-profiles-800.webp 800w, images/jet-profiles-1400.webp 1400w" sizes="(min-width: 880px) 704px, calc(100vw - 40px)">
+            <img src="images/jet-profiles-1400.png" srcset="images/jet-profiles-800.png 800w, images/jet-profiles-1400.png 1400w" sizes="(min-width: 880px) 704px, calc(100vw - 40px)" width="1400" height="731" loading="lazy" alt="M87's jet observed at 15 GHz above a simulated jet at the same resolution, with brightness profiles across the jet at 10 milliarcseconds on the right.">
+          </picture></a>
+          <figcaption>M87's jet at 15&nbsp;GHz (top; MOJAVE, <a href="https://ui.adsabs.harvard.edu/abs/2018ApJS..234...12L">Lister et al. 2018</a>) and the magnetic energy density in a snapshot of my MAD simulation, summed along the line of sight and viewed 17° from the jet axis at the same resolution (bottom; 1&nbsp;mas&nbsp;≈&nbsp;260&nbsp;r<sub>g</sub>). Right: brightness across the jet at 10&nbsp;mas. M87's jet is brightest at its edges, while the simulated magnetic energy peaks on the axis.</figcaption>
+        </figure>
+        <p>M87's jet is brighter along its edges than along its axis (<a href="https://ui.adsabs.harvard.edu/abs/2018ApJ...855..128W">Walker et al. 2018</a>), and simulations like mine don't reproduce this yet. One reason is the jet's funnel: GRMHD simulations can't predict how much plasma fills it, so they inject gas wherever the density gets too low.</p>
+        <figure class="schematic">
+          <a href="images/raytracer.svg" title="Open full size">
+          <svg id="raytracer" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" role="img" aria-labelledby="rt-title rt-desc" font-family="'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+            <title id="rt-title">The planned backward ray tracer</title>
+            <desc id="rt-desc">A virtual camera on the right traces rays backward toward a black hole with an accretion disk and two jets, drawn over an adaptive grid that is finest along the jet. One ray crosses the jet and picks up the most emission at its bright edges; another scatters off hot gas above the disk and turns toward the jet's edge.</desc>
+            <defs>
+              <clipPath id="rt-scene"><rect x="10" y="0" width="320" height="360"/></clipPath>
+              <radialGradient id="rt-grid-fade" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(170 185) scale(150 230)"><stop offset="0" stop-color="#fff"/><stop offset="0.6" stop-color="#d9d9d9"/><stop offset="1" stop-color="#000"/></radialGradient>
+              <mask id="rt-grid-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="560" height="360"><rect width="560" height="360" fill="url(#rt-grid-fade)"/></mask>
+              <linearGradient id="rt-down-fade" gradientUnits="userSpaceOnUse" x1="0" y1="200" x2="0" y2="350"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+              <mask id="rt-down-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="560" height="360"><rect width="560" height="360" fill="url(#rt-down-fade)"/></mask>
+              <radialGradient id="rt-disk"><stop offset="0" stop-color="#fde7cf"/><stop offset="0.35" stop-color="#f3b27a"/><stop offset="0.75" stop-color="#d67054" stop-opacity="0.85"/><stop offset="1" stop-color="#d67054" stop-opacity="0"/></radialGradient>
+              <radialGradient id="rt-corona"><stop offset="0" stop-color="#f6b38f" stop-opacity="0.55"/><stop offset="1" stop-color="#f6b38f" stop-opacity="0"/></radialGradient>
+              <marker id="rt-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4a2f9e"/></marker>
+              <marker id="rt-arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto"><path d="M0 0L10 5L0 10z" fill="#c2185b"/></marker>
+            </defs>
+            <g clip-path="url(#rt-scene)" mask="url(#rt-grid-mask)"><path d="M10 0h40v40h-40zM50 0h40v40h-40zM10 40h40v40h-40zM50 40h40v40h-40zM10 80h40v40h-40zM50 80h40v40h-40zM10 120h40v40h-40zM50 120h40v40h-40zM10 160h40v40h-40zM50 160h40v40h-40zM10 200h40v40h-40zM50 200h40v40h-40zM10 240h40v40h-40zM50 240h40v40h-40zM10 280h40v40h-40zM50 280h40v40h-40zM10 320h40v40h-40zM50 320h40v40h-40zM90 0h20v20h-20zM110 0h20v20h-20zM90 20h20v20h-20zM110 20h20v20h-20zM130 0h20v20h-20zM150 0h20v20h-20zM130 20h20v20h-20zM150 20h20v20h-20zM90 40h20v20h-20zM110 40h20v20h-20zM90 60h20v20h-20zM110 60h20v20h-20zM130 40h20v20h-20zM150 40h20v20h-20zM130 60h20v20h-20zM150 60h20v20h-20zM90 80h20v20h-20zM110 80h20v20h-20zM90 100h20v20h-20zM110 100h20v20h-20zM130 80h20v20h-20zM150 80h20v20h-20zM130 100h20v20h-20zM150 100h20v20h-20zM90 120h20v20h-20zM110 120h20v20h-20zM90 140h20v20h-20zM110 140h20v20h-20zM130 120h20v20h-20zM150 120h20v20h-20zM130 140h20v20h-20zM150 140h20v20h-20zM90 160h20v20h-20zM110 160h20v20h-20zM90 180h20v20h-20zM110 180h20v20h-20zM130 160h20v20h-20zM150 160h20v20h-20zM130 180h20v20h-20zM150 180h20v20h-20zM90 200h20v20h-20zM110 200h20v20h-20zM90 220h20v20h-20zM110 220h20v20h-20zM130 200h20v20h-20zM150 200h20v20h-20zM130 220h20v20h-20zM150 220h20v20h-20zM90 240h20v20h-20zM110 240h20v20h-20zM90 260h20v20h-20zM110 260h20v20h-20zM130 240h20v20h-20zM150 240h20v20h-20zM130 260h20v20h-20zM150 260h20v20h-20zM90 280h20v20h-20zM110 280h20v20h-20zM90 300h20v20h-20zM110 300h20v20h-20zM130 280h20v20h-20zM150 280h20v20h-20zM130 300h20v20h-20zM150 300h20v20h-20zM90 320h20v20h-20zM110 320h20v20h-20zM90 340h20v20h-20zM110 340h20v20h-20zM130 320h20v20h-20zM150 320h20v20h-20zM130 340h20v20h-20zM150 340h20v20h-20zM170 0h20v20h-20zM190 0h20v20h-20zM170 20h20v20h-20zM190 20h20v20h-20zM210 0h20v20h-20zM230 0h20v20h-20zM210 20h20v20h-20zM230 20h20v20h-20zM170 40h20v20h-20zM190 40h20v20h-20zM170 60h20v20h-20zM190 60h20v20h-20zM210 40h20v20h-20zM230 40h20v20h-20zM210 60h20v20h-20zM230 60h20v20h-20zM170 80h20v20h-20zM190 80h20v20h-20zM170 100h20v20h-20zM190 100h20v20h-20zM210 80h20v20h-20zM230 80h20v20h-20zM210 100h20v20h-20zM230 100h20v20h-20zM170 120h20v20h-20zM190 120h20v20h-20zM170 140h20v20h-20zM190 140h20v20h-20zM210 120h20v20h-20zM230 120h20v20h-20zM210 140h20v20h-20zM230 140h20v20h-20zM170 160h20v20h-20zM190 160h20v20h-20zM170 180h20v20h-20zM190 180h20v20h-20zM210 160h20v20h-20zM230 160h20v20h-20zM210 180h20v20h-20zM230 180h20v20h-20zM170 200h20v20h-20zM190 200h20v20h-20zM170 220h20v20h-20zM190 220h20v20h-20zM210 200h20v20h-20zM230 200h20v20h-20zM210 220h20v20h-20zM230 220h20v20h-20zM170 240h20v20h-20zM190 240h20v20h-20zM170 260h20v20h-20zM190 260h20v20h-20zM210 240h20v20h-20zM230 240h20v20h-20zM210 260h20v20h-20zM230 260h20v20h-20zM170 280h20v20h-20zM190 280h20v20h-20zM170 300h20v20h-20zM190 300h20v20h-20zM210 280h20v20h-20zM230 280h20v20h-20zM210 300h20v20h-20zM230 300h20v20h-20zM170 320h20v20h-20zM190 320h20v20h-20zM170 340h20v20h-20zM190 340h20v20h-20zM210 320h20v20h-20zM230 320h20v20h-20zM210 340h20v20h-20zM230 340h20v20h-20zM250 0h40v40h-40zM290 0h40v40h-40zM250 40h40v40h-40zM290 40h40v40h-40zM250 80h40v40h-40zM290 80h40v40h-40zM250 120h40v40h-40zM290 120h40v40h-40zM250 160h40v40h-40zM290 160h40v40h-40zM250 200h40v40h-40zM290 200h40v40h-40zM250 240h40v40h-40zM290 240h40v40h-40zM250 280h40v40h-40zM290 280h40v40h-40zM250 320h40v40h-40zM290 320h40v40h-40z" fill="none" stroke="#cdc9de" stroke-width="0.8"/></g>
+            <ellipse cx="170" cy="196" rx="120" ry="60" fill="url(#rt-corona)"/>
+            <g mask="url(#rt-down-mask)"><path d="M167 200L160.2 204L157.4 208L155.2 212L153.4 216L151.8 220L150.3 224L149 228L147.8 232L146.6 236L145.5 240L144.4 244L143.4 248L142.5 252L141.6 256L140.7 260L139.8 264L139 268L138.2 272L137.4 276L136.6 280L135.8 284L135.1 288L134.4 292L133.7 296L133 300L132.3 304L131.7 308L131 312L130.4 316L129.8 320L129.1 324L128.5 328L127.9 332L127.3 336L126.8 340L126.2 344L125.6 348L214.4 348L213.8 344L213.2 340L212.7 336L212.1 332L211.5 328L210.9 324L210.2 320L209.6 316L209 312L208.3 308L207.7 304L207 300L206.3 296L205.6 292L204.9 288L204.2 284L203.4 280L202.6 276L201.8 272L201 268L200.2 264L199.3 260L198.4 256L197.5 252L196.6 248L195.6 244L194.5 240L193.4 236L192.2 232L191 228L189.7 224L188.2 220L186.6 216L184.8 212L182.6 208L179.8 204L173 200Z" fill="#fbe6de"/><path d="M167 200L160.2 204L157.4 208L155.2 212L153.4 216L151.8 220L150.3 224L149 228L147.8 232L146.6 236L145.5 240L144.4 244L143.4 248L142.5 252L141.6 256L140.7 260L139.8 264L139 268L138.2 272L137.4 276L136.6 280L135.8 284L135.1 288L134.4 292L133.7 296L133 300L132.3 304L131.7 308L131 312L130.4 316L129.8 320L129.1 324L128.5 328L127.9 332L127.3 336L126.8 340L126.2 344L125.6 348M173 200L179.8 204L182.6 208L184.8 212L186.6 216L188.2 220L189.7 224L191 228L192.2 232L193.4 236L194.5 240L195.6 244L196.6 248L197.5 252L198.4 256L199.3 260L200.2 264L201 268L201.8 272L202.6 276L203.4 280L204.2 284L204.9 288L205.6 292L206.3 296L207 300L207.7 304L208.3 308L209 312L209.6 316L210.2 320L210.9 324L211.5 328L212.1 332L212.7 336L213.2 340L213.8 344L214.4 348" fill="none" stroke="#d67054" stroke-width="11" stroke-opacity="0.18" stroke-linejoin="round"/><path d="M167 200L160.2 204L157.4 208L155.2 212L153.4 216L151.8 220L150.3 224L149 228L147.8 232L146.6 236L145.5 240L144.4 244L143.4 248L142.5 252L141.6 256L140.7 260L139.8 264L139 268L138.2 272L137.4 276L136.6 280L135.8 284L135.1 288L134.4 292L133.7 296L133 300L132.3 304L131.7 308L131 312L130.4 316L129.8 320L129.1 324L128.5 328L127.9 332L127.3 336L126.8 340L126.2 344L125.6 348M173 200L179.8 204L182.6 208L184.8 212L186.6 216L188.2 220L189.7 224L191 228L192.2 232L193.4 236L194.5 240L195.6 244L196.6 248L197.5 252L198.4 256L199.3 260L200.2 264L201 268L201.8 272L202.6 276L203.4 280L204.2 284L204.9 288L205.6 292L206.3 296L207 300L207.7 304L208.3 308L209 312L209.6 316L210.2 320L210.9 324L211.5 328L212.1 332L212.7 336L213.2 340L213.8 344L214.4 348" fill="none" stroke="#d67054" stroke-width="3.2" stroke-linejoin="round"/></g>
+            <path d="M167 200L160.2 196L157.4 192L155.2 188L153.4 184L151.8 180L150.3 176L149 172L147.8 168L146.6 164L145.5 160L144.4 156L143.4 152L142.5 148L141.6 144L140.7 140L139.8 136L139 132L138.2 128L137.4 124L136.6 120L135.8 116L135.1 112L134.4 108L133.7 104L133 100L132.3 96L131.7 92L131 88L130.4 84L129.8 80L129.1 76L128.5 72L127.9 68L127.3 64L126.8 60L126.2 56L125.6 52L125.1 48L124.5 44L124 40L123.5 36L122.9 32L122.4 28L121.9 24L121.4 20L120.9 16L120.4 12L119.9 8L119.4 4L118.9 0L221.1 0L220.6 4L220.1 8L219.6 12L219.1 16L218.6 20L218.1 24L217.6 28L217.1 32L216.5 36L216 40L215.5 44L214.9 48L214.4 52L213.8 56L213.2 60L212.7 64L212.1 68L211.5 72L210.9 76L210.2 80L209.6 84L209 88L208.3 92L207.7 96L207 100L206.3 104L205.6 108L204.9 112L204.2 116L203.4 120L202.6 124L201.8 128L201 132L200.2 136L199.3 140L198.4 144L197.5 148L196.6 152L195.6 156L194.5 160L193.4 164L192.2 168L191 172L189.7 176L188.2 180L186.6 184L184.8 188L182.6 192L179.8 196L173 200Z" fill="#fbe6de"/><path d="M167 200L160.2 196L157.4 192L155.2 188L153.4 184L151.8 180L150.3 176L149 172L147.8 168L146.6 164L145.5 160L144.4 156L143.4 152L142.5 148L141.6 144L140.7 140L139.8 136L139 132L138.2 128L137.4 124L136.6 120L135.8 116L135.1 112L134.4 108L133.7 104L133 100L132.3 96L131.7 92L131 88L130.4 84L129.8 80L129.1 76L128.5 72L127.9 68L127.3 64L126.8 60L126.2 56L125.6 52L125.1 48L124.5 44L124 40L123.5 36L122.9 32L122.4 28L121.9 24L121.4 20L120.9 16L120.4 12L119.9 8L119.4 4L118.9 0M173 200L179.8 196L182.6 192L184.8 188L186.6 184L188.2 180L189.7 176L191 172L192.2 168L193.4 164L194.5 160L195.6 156L196.6 152L197.5 148L198.4 144L199.3 140L200.2 136L201 132L201.8 128L202.6 124L203.4 120L204.2 116L204.9 112L205.6 108L206.3 104L207 100L207.7 96L208.3 92L209 88L209.6 84L210.2 80L210.9 76L211.5 72L212.1 68L212.7 64L213.2 60L213.8 56L214.4 52L214.9 48L215.5 44L216 40L216.5 36L217.1 32L217.6 28L218.1 24L218.6 20L219.1 16L219.6 12L220.1 8L220.6 4L221.1 0" fill="none" stroke="#d67054" stroke-width="11" stroke-opacity="0.18" stroke-linejoin="round"/><path d="M167 200L160.2 196L157.4 192L155.2 188L153.4 184L151.8 180L150.3 176L149 172L147.8 168L146.6 164L145.5 160L144.4 156L143.4 152L142.5 148L141.6 144L140.7 140L139.8 136L139 132L138.2 128L137.4 124L136.6 120L135.8 116L135.1 112L134.4 108L133.7 104L133 100L132.3 96L131.7 92L131 88L130.4 84L129.8 80L129.1 76L128.5 72L127.9 68L127.3 64L126.8 60L126.2 56L125.6 52L125.1 48L124.5 44L124 40L123.5 36L122.9 32L122.4 28L121.9 24L121.4 20L120.9 16L120.4 12L119.9 8L119.4 4L118.9 0M173 200L179.8 196L182.6 192L184.8 188L186.6 184L188.2 180L189.7 176L191 172L192.2 168L193.4 164L194.5 160L195.6 156L196.6 152L197.5 148L198.4 144L199.3 140L200.2 136L201 132L201.8 128L202.6 124L203.4 120L204.2 116L204.9 112L205.6 108L206.3 104L207 100L207.7 96L208.3 92L209 88L209.6 84L210.2 80L210.9 76L211.5 72L212.1 68L212.7 64L213.2 60L213.8 56L214.4 52L214.9 48L215.5 44L216 40L216.5 36L217.1 32L217.6 28L218.1 24L218.6 20L219.1 16L219.6 12L220.1 8L220.6 4L221.1 0" fill="none" stroke="#d67054" stroke-width="3.2" stroke-linejoin="round"/>
+            <ellipse cx="170" cy="200" rx="150" ry="6.5" fill="url(#rt-disk)"/>
+            <circle cx="170" cy="200" r="8" fill="#0c0b18" stroke="#fde7cf" stroke-width="2"/>
+            <path d="M476 88H100" stroke="#4a2f9e" stroke-width="2.2" marker-end="url(#rt-arrow)"/>
+            <circle cx="205" cy="88" r="3.9" fill="#d67054" stroke="#fff" stroke-width="0.75"/><circle cx="193" cy="88" r="2.8" fill="#d67054" stroke="#fff" stroke-width="0.75"/><circle cx="181.5" cy="88" r="2.1" fill="#d67054" stroke="#fff" stroke-width="0.75"/><circle cx="170" cy="88" r="1.9" fill="#d67054" stroke="#fff" stroke-width="0.75"/><circle cx="158.5" cy="88" r="2.1" fill="#d67054" stroke="#fff" stroke-width="0.75"/><circle cx="147" cy="88" r="2.8" fill="#d67054" stroke="#fff" stroke-width="0.75"/><circle cx="135" cy="88" r="3.9" fill="#d67054" stroke="#fff" stroke-width="0.75"/>
+            <path d="M476 184L249 170.5" stroke="#4a2f9e" stroke-width="2.2" marker-end="url(#rt-arrow)"/>
+            <path d="M235.5 163.4L205.5 118.7" stroke="#c2185b" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#rt-arrow-red)"/>
+            <polygon points="240,163 241.6,167.2 246.1,166.5 243.2,170 246.1,173.5 241.6,172.8 240,177 238.4,172.8 233.9,173.5 236.8,170 233.9,166.5 238.4,167.2" fill="#c2185b"/>
+            <rect x="476" y="72" width="48" height="192" rx="3" fill="#fff"/>
+            <rect x="476" y="72" width="24" height="32" fill="#e9e4f7"/><rect x="476" y="168" width="24" height="32" fill="#e9e4f7"/>
+            <path d="M500 72V264M476 104H524M476 136H524M476 168H524M476 200H524M476 232H524" stroke="#bdb9cc"/>
+            <rect x="476" y="72" width="48" height="192" rx="3" fill="none" stroke="#4f4d66" stroke-width="1.5"/>
+            <g fill="none" stroke="#75728a"><path d="M114 28L156 50"/><path d="M229 19L216.5 35"/><path d="M143 221L163 206"/></g>
+            <g font-size="15" fill="#4f4d66">
+              <text x="110" y="22" text-anchor="end">pair-loaded</text><text x="110" y="39" text-anchor="end">funnel</text>
+              <text x="232" y="24">bright sheath</text>
+              <text x="140" y="226" text-anchor="end">black hole</text>
+              <text x="226" y="226">accretion disk</text>
+              <text x="500" y="286" text-anchor="middle">virtual camera</text>
+              <text x="466" y="56" text-anchor="end" fill="#4a2f9e" font-weight="600">backward ray:</text>
+              <text x="466" y="73" text-anchor="end" fill="#4a2f9e" font-weight="600">emission + absorption</text>
+              <text x="262" y="126" fill="#c2185b" font-weight="600">Compton scattering:</text>
+              <text x="262" y="143" fill="#c2185b" font-weight="600">new direction + weight</text>
+              <text x="14" y="292" font-size="13.5" fill="#75728a">adaptive grid:</text>
+              <text x="14" y="308" font-size="13.5" fill="#75728a">finer near the jet</text>
+            </g>
+          </svg>
+          </a>
+          <figcaption>The planned backward Monte Carlo ray tracer. Rays start at the pixels of a virtual camera and are traced back through the simulation's adaptive grid, picking up emission and absorption along the way. The dots on the upper ray mark the emission it collects, which is strongest at the jet's bright edges. At each sampled Compton scattering, a ray takes a new direction and statistical weight.</figcaption>
+        </figure>
+        <p>I plan to build a backward Monte Carlo ray-tracing code that follows light from each camera pixel back through curved spacetime, including Compton scattering, to the plasma in my simulations' adaptive grids. Codes that include scattering usually send photons forward from the plasma instead, so most never reach the camera (<a href="https://ui.adsabs.harvard.edu/abs/2009ApJS..184..387D">Dolence et al. 2009</a>). I'll use the code to test whether electron–positron pairs, created when photons collide (<a href="https://ui.adsabs.harvard.edu/abs/2021ApJ...907...73W">Wong et al. 2021</a>) and energized by magnetic dissipation, can explain the jet's bright edges.</p>
+      </section>
+
+      <!-- ===================== Publications ===================== -->
+      <section id="publications">
+        <h2>Publications</h2>
+        <ul class="entries">
+          <li>
+            <p class="title">Does the Jet of M87* Precess or Wobble?</p>
+            <p class="authors"><span class="me">Van Gerpen, G.</span>, Bambic, C., &amp; Liska, M.</p>
+            <p class="row"><span>In preparation for <em>The Astrophysical Journal</em></span> <span class="when">Expected Dec 2026</span></p>
+          </li>
+          <li>
+            <p class="title">Time Dilation Applied to Moving Black Holes</p>
+            <p class="authors"><span class="me">Van Gerpen, G.</span> &amp; Most, E.</p>
+            <p class="row"><span>In preparation for <em>Physical Review D</em></span> <span class="when">Expected Dec 2026–Jan 2027</span></p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ===================== Talks and posters ===================== -->
+      <section id="talks">
+        <h2>Talks and Posters</h2>
+        <ul class="entries">
+          <li>
+            <p class="title">Time Dilation Applied to Moving Black Holes <span class="tag">Talks</span></p>
+            <ul class="rows">
+              <li><span>SURF Research Presentation, Caltech</span> <span class="when">Aug 2026</span></li>
+              <li><span>Hopkins Group Meeting, Caltech</span> <span class="when">Aug 2026</span></li>
+              <li><span>Numerical Relativity Group Meeting, Caltech</span> <span class="when">Jul 2026</span></li>
+            </ul>
+          </li>
+          <li>
+            <p class="title">Does the Jet of M87* Precess or Wobble? <span class="tag">Poster</span></p>
+            <ul class="rows">
+              <li><span>Frontiers of Relativistic Plasma Physics in Astrophysics and Laboratory Experiments, Kavli Institute for Theoretical Physics, UC Santa Barbara</span> <span class="when">Aug 2025</span></li>
+            </ul>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ===================== Honors ===================== -->
+      <section id="honors">
+        <h2>Honors</h2>
+        <ul class="rows honors">
+          <li><span>Summer Undergraduate Research Fellowship (SURF), Caltech</span> <span class="when">2026</span></li>
+          <li><span>Letson Research Fellowship, Georgia Tech <span class="note">Competitive funding for independent research on my own proposals</span></span> <span class="when">2025, 2026</span></li>
+        </ul>
+      </section>
+
+      <!-- ===================== Software and computing ===================== -->
+      <section id="software">
+        <h2>Software and Computing</h2>
+        <ul class="entries">
+          <li>
+            <p class="name">Time dilation in H-AMR <span class="tag">Caltech SURF · 2026</span></p>
+            <p class="desc">Time-dilation methods for H-AMR, the GPU-accelerated GRMHD code with adaptive mesh refinement. They slow the gas's evolution near the black hole so the rest of the grid can take larger time steps. I implemented them for stationary and moving black holes and developed a formulation for orbiting ones. The runs were on TACC's Frontera and Vista.</p>
+          </li>
+          <li>
+            <p class="name">M87 jet analysis pipeline <span class="tag">Georgia Tech · 2025–present</span></p>
+            <p class="desc">MPI-parallel Python (mpi4py) for petabyte-scale H-AMR output, running on Oak Ridge's analysis clusters. It builds mock radio images of the jets and measures their direction and shape, along with the accretion rate, magnetic flux and jet power.</p>
+          </li>
+          <li>
+            <p class="name">Backward Monte Carlo ray tracer <span class="tag">Planned</span></p>
+            <p class="desc">Traces light from each camera pixel back through curved spacetime and the simulation's adaptive grid, including Compton scattering. See the ray-tracing section above.</p>
+          </li>
+        </ul>
+        <ul class="rows skills">
+          <li><span class="label">Supercomputers</span> <span>Aurora (Argonne), Andes and Riker (Oak Ridge), Frontera and Vista (TACC)</span></li>
+          <li><span class="label">Languages</span> <span>Python (NumPy, SciPy, mpi4py), C/C++, Java, Lean</span></li>
+          <li><span class="label">Tools</span> <span>MPI, Slurm, Unix/Linux, LaTeX</span></li>
+        </ul>
+      </section>
+
+      <!-- ===================== Contact ===================== -->
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>Email is the best way to reach me, at <a href="mailto:ggerpen3@gatech.edu">ggerpen3@gatech.edu</a> or <a href="mailto:grantvangerpen@gmail.com">grantvangerpen@gmail.com</a>. My <a href="cv.pdf">CV</a> has more detail, including coursework and technical skills.</p>
+      </section>
+
+      <p class="updated">Last updated November 2026</p>
+    </main>
+
+  </div>
+  <script src="wobble.js" defer></script>
+  <script>
+    // Research movies: only the movie most in view plays (so at most one decodes at a time), they pause when
+    // scrolled away, and a movie the viewer paused stays paused. With reduced motion turned on, nothing starts
+    // by itself; the viewer can press play.
+    (function () {
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (reduce || !("IntersectionObserver" in window)) return;
+      var videos = Array.prototype.slice.call(document.querySelectorAll("video[data-autoplay]"));
+      var inView = new Map();
+      function autoPause(video) {
+        if (!video.paused) { video.autoPaused = true; video.pause(); }
+      }
+      var watcher = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          inView.set(entry.target, entry.isIntersecting ? entry.intersectionRatio : 0);
+        });
+        var best = null, bestRatio = 0.25;
+        videos.forEach(function (video) {
+          var ratio = inView.get(video) || 0;
+          if (ratio >= bestRatio) { best = video; bestRatio = ratio; }
+        });
+        videos.forEach(function (video) {
+          if (video !== best) autoPause(video);
+          else if (video.paused && !video.pausedByViewer) video.play().catch(function () {});
+        });
+      }, { threshold: [0, 0.25, 0.5, 0.75, 1] });
+      videos.forEach(function (video) {
+        video.addEventListener("pause", function () {
+          if (video.autoPaused) video.autoPaused = false;
+          else video.pausedByViewer = true;
+        });
+        video.addEventListener("play", function () { video.pausedByViewer = false; });
+        watcher.observe(video);
+      });
+    })();
+  </script>
+</body>
+</html>
