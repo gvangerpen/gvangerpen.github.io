@@ -145,7 +145,7 @@ a:hover {
     top: 0;
     right: 0;
     left: 0;
-    max-width: 68rem;
+    max-width: 76rem; /* how close the card and the menu come to the sides */
     margin-inline: auto;
   }
 }
