@@ -153,7 +153,7 @@
             </div>
             <button type="button" class="toy-play" id="toy-play">Pause</button>
           </div>
-          <figcaption>Toy model, not simulation data. In precession mode the jet swings with a fixed 11-year period. In wobble mode its direction drifts at random, dominated by slow changes. Over a window as long as the radio record, the wobble sometimes looks like a regular cycle, which is why telling the two apart takes care. Point at the plot to read off the angle at any time.</figcaption>
+          <figcaption>Toy model, not simulation data. In precession mode the jet swings with a fixed 11-year period. In wobble mode its direction drifts at random, dominated by slow changes. Over a window as long as the radio record, random wobble can mimic a regular cycle, so the two are hard to tell apart. Point at the plot to read off the angle at any time.</figcaption>
         </figure>
       </section>
 
@@ -170,13 +170,13 @@
           <video data-autoplay src="media/time-dilation-binary.mp4" poster="media/time-dilation-binary-poster.jpg" width="960" height="510" muted loop playsinline controls preload="none" aria-label="Movie of gas around a pair of orbiting black holes, from two runs side by side, without and with time dilation around one hole."></video>
           <figcaption>Bondi accretion onto a binary black hole, shown in its center-of-mass frame as both holes orbit. The two runs are identical except for time dilation, which is off on the left and on around the primary hole on the right (inside the red circle). The white arrow shows the primary's motion, about 0.11c.</figcaption>
         </figure>
-        <p>I tested the method on magnetized Bondi–Hoyle–Lyttleton accretion and extended it to moving and orbiting black holes using time-dependent boosts and comoving coordinates, with binary black hole accretion in mind. Some configurations allow theoretical speedups of about 15×. A paper with Elias Most is in preparation.</p>
+        <p>I tested the method on magnetized Bondi–Hoyle–Lyttleton accretion and extended it to moving and orbiting black holes using time-dependent boosts and comoving coordinates, with binary black hole accretion in mind. Some configurations achieved speedups of about 15×. A paper with Elias Most is in preparation.</p>
       </section>
 
-      <!-- ===================== Research 3: ray tracing (planned) ===================== -->
+      <!-- ===================== Research 3: ray tracing (in progress) ===================== -->
       <section id="ray-tracing">
-        <p class="eyebrow">Planned</p>
-        <h2>Next: ray tracing M87's limb-brightened jet</h2>
+        <p class="eyebrow">In progress</p>
+        <h2>Ray tracing M87's limb-brightened jet</h2>
         <figure>
           <a href="images/jet-profiles-1400.png" title="Open full size"><picture>
             <source type="image/webp" srcset="images/jet-profiles-800.webp 800w, images/jet-profiles-1400.webp 1400w" sizes="(min-width: 880px) 704px, calc(100vw - 40px)">
@@ -188,7 +188,7 @@
         <figure class="schematic">
           <a href="images/raytracer.svg" title="Open full size">
           <svg id="raytracer" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" role="img" aria-labelledby="rt-title rt-desc" font-family="'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-            <title id="rt-title">The planned backward ray tracer</title>
+            <title id="rt-title">The backward ray tracer I'm building</title>
             <desc id="rt-desc">A virtual camera on the right traces rays backward toward a black hole with an accretion disk and two jets, drawn over an adaptive grid that is finest along the jet. One ray crosses the jet and picks up the most emission at its bright edges; another scatters off hot gas above the disk and turns toward the jet's edge.</desc>
             <defs>
               <clipPath id="rt-scene"><rect x="10" y="0" width="320" height="360"/></clipPath>
@@ -232,9 +232,9 @@
             </g>
           </svg>
           </a>
-          <figcaption>The planned backward Monte Carlo ray tracer. Rays start at the pixels of a virtual camera and are traced back through the simulation's adaptive grid, picking up emission and absorption along the way. The dots on the upper ray mark the emission it collects, which is strongest at the jet's bright edges. At each sampled Compton scattering, a ray takes a new direction and statistical weight.</figcaption>
+          <figcaption>The backward Monte Carlo ray tracer I'm building. Rays start at the pixels of a virtual camera and are traced back through the simulation's adaptive grid, picking up emission and absorption along the way. The dots on the upper ray mark the emission it collects, which is strongest at the jet's bright edges. At each sampled Compton scattering, a ray takes a new direction and statistical weight.</figcaption>
         </figure>
-        <p>I plan to build a backward Monte Carlo ray-tracing code that follows light from each camera pixel back through curved spacetime, including Compton scattering, to the plasma in my simulations' adaptive grids. Codes that include scattering usually send photons forward from the plasma instead, so most never reach the camera (<a href="https://ui.adsabs.harvard.edu/abs/2009ApJS..184..387D">Dolence et al. 2009</a>). I'll use the code to test whether electron–positron pairs, created when photons collide (<a href="https://ui.adsabs.harvard.edu/abs/2021ApJ...907...73W">Wong et al. 2021</a>) and energized by magnetic dissipation, can explain the jet's bright edges.</p>
+        <p>I'm building a backward Monte Carlo ray-tracing code that follows light from each camera pixel back through curved spacetime, including Compton scattering, to the plasma in my simulations' adaptive grids. Codes that include scattering usually send photons forward from the plasma instead, so most never reach the camera (<a href="https://ui.adsabs.harvard.edu/abs/2009ApJS..184..387D">Dolence et al. 2009</a>). I'll use the code to test whether electron–positron pairs, created when photons collide (<a href="https://ui.adsabs.harvard.edu/abs/2021ApJ...907...73W">Wong et al. 2021</a>) and energized by magnetic dissipation, can explain the jet's bright edges.</p>
       </section>
 
       <!-- ===================== Publications ===================== -->
@@ -304,7 +304,7 @@
             <p class="desc">MPI-parallel Python (mpi4py) for petabyte-scale H-AMR output, running on Oak Ridge's analysis clusters. It builds mock radio images of the jets and measures their direction and shape, along with the accretion rate, magnetic flux and jet power.</p>
           </li>
           <li>
-            <p class="name">Backward Monte Carlo ray tracer <span class="tag">Planned</span></p>
+            <p class="name">Backward Monte Carlo ray tracer <span class="tag">In progress</span></p>
             <p class="desc">Traces light from each camera pixel back through curved spacetime and the simulation's adaptive grid, including Compton scattering. See the ray-tracing section above.</p>
           </li>
         </ul>
