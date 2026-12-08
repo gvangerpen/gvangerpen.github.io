@@ -21,12 +21,12 @@
 
   // ---- Model (units: years and degrees) ----
   const DT = 0.02; // simulation step
-  const WINDOW = 22; // trace length, about the span of the radio record
+  const WINDOW = 16; // trace length: the observed position-angle record, 2006-2022
   const KEEP = 32; // history kept in memory
   const N = Math.round(KEEP / DT);
   const RATE = 2; // simulated years per second of animation
   const PERIOD = 11; // precession period
-  const AMP = 7; // precession amplitude
+  const AMP = 5; // precession amplitude: the ~10 deg peak to peak reported for M87's jet
   const SIGMA = 4.5; // wobble standard deviation
   const TAU = 4; // wobble correlation time
   const SMOOTH = 0.6; // wobble smoothing time
@@ -36,9 +36,9 @@
 
   const LABELS = {
     precess:
-      "Toy model trace of the jet's position angle over the last 22 years in precession mode: a regular 11-year cycle between about plus and minus 7 degrees.",
+      "Toy model trace of the jet's position angle over the last 16 years in precession mode: a regular 11-year cycle between about plus and minus 5 degrees.",
     wobble:
-      "Toy model trace of the jet's position angle over the last 22 years in red-noise wobble mode: slow random drifts, usually within about 5 degrees of the average.",
+      "Toy model trace of the jet's position angle over the last 16 years in red-noise wobble mode: slow random drifts, usually within about 5 degrees of the average.",
   };
 
   const history = { precess: new Float32Array(N), wobble: new Float32Array(N) };
@@ -259,7 +259,7 @@
 
     // Time labels
     ctx.textBaseline = "top";
-    for (const a of [20, 15, 10, 5, 0]) {
+    for (let a = WINDOW - (WINDOW % 5); a >= 0; a -= 5) {
       ctx.textAlign = a === 0 ? "right" : "center";
       ctx.fillText(a === 0 ? "now" : `−${a} yr`, a === 0 ? X(0) + 6 : X(a), padT + ph + 8);
     }

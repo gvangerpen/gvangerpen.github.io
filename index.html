@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Grant Van Gerpen</title>
-  <meta name="description" content="Grant Van Gerpen uses GRMHD simulations to study how black holes launch relativistic jets. Physics and mathematics at Georgia Tech; Caltech SURF Fellow, 2026.">
+  <meta name="description" content="Grant Van Gerpen, a physics and mathematics undergraduate at Georgia Tech, uses GRMHD simulations to study black hole jets. First-author paper: arXiv:2612.06406.">
   <meta name="author" content="Grant Van Gerpen">
   <meta name="theme-color" content="#ffffff">
 
@@ -14,10 +14,11 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://gvangerpen.github.io/">
   <meta property="og:title" content="Grant Van Gerpen">
-  <meta property="og:description" content="GRMHD simulations of black hole accretion and relativistic jets. Physics and mathematics at Georgia Tech.">
+  <meta property="og:description" content="Physics and mathematics undergraduate at Georgia Tech who uses GRMHD simulations to study black hole jets. First-author paper: arXiv:2612.06406.">
   <meta property="og:image" content="https://gvangerpen.github.io/images/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Slice through a black hole simulation, turned on its side, with dark jet channels running left and right from a bright center.">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -51,7 +52,7 @@
       <source media="(max-width: 640px)" type="image/webp" srcset="images/hero-tall-800.webp 800w, images/hero-tall-1200.webp 1200w" sizes="100vw">
       <source media="(max-width: 640px)" srcset="images/hero-tall-800.jpg 800w, images/hero-tall-1200.jpg 1200w" sizes="100vw">
       <source type="image/webp" srcset="images/hero-wide-1600.webp 1600w, images/hero-wide-2400.webp 2400w, images/hero-wide-3200.webp 3200w" sizes="100vw">
-      <img src="images/hero-wide-2400.jpg" srcset="images/hero-wide-1600.jpg 1600w, images/hero-wide-2400.jpg 2400w, images/hero-wide-3200.jpg 3200w" sizes="100vw" width="2400" height="960" fetchpriority="high" alt="Slice through a black hole simulation: two narrow, dark channels, the jets, run outward from a bright center of dense gas through turbulent purple surroundings.">
+      <img src="images/hero-wide-2400.jpg" srcset="images/hero-wide-1600.jpg 1600w, images/hero-wide-2400.jpg 2400w, images/hero-wide-3200.jpg 3200w" sizes="100vw" width="2400" height="960" fetchpriority="high" alt="Slice through a black hole simulation, turned on its side: two narrow, dark channels, the jets, run left and right from a bright center, and bright, turbulent gas fans out above and below it.">
     </picture>
     <div class="masthead-inner">
       <!-- Section links: top right of the image (across its top on phones) -->
@@ -105,35 +106,36 @@
     <main id="main">
 
       <!-- ===================== Caption for the masthead image ===================== -->
-      <p class="masthead-caption">Above: gas density in a slice through my magnetically arrested (MAD) simulation of an M87-like black hole, the same snapshot as the first figure below. The two jets run outward from the black hole through dark, low-density channels, and the densest gas (bright) is the accretion flow around it.</p>
+      <p class="masthead-caption">Above: gas density in a slice through our simulation of a black hole like M87*, the same snapshot as the first figure below, turned on its side. The two jets run left and right from the black hole through dark, low-density channels, and the brightest, densest gas is the accretion flow around it.</p>
 
       <!-- ===================== About ===================== -->
       <section id="about">
         <h2>About Me</h2>
-        <p>I'm a senior at Georgia Tech studying physics and mathematics. I use general relativistic magnetohydrodynamic (GRMHD) simulations to study how black holes launch relativistic jets and why those jets vary. I work with <a href="https://www.matthewliska.com">Matthew Liska</a> and Christopher Bambic at Georgia Tech, and in summer 2026 I worked with <a href="https://comp-relastro.caltech.edu">Elias Most</a> at Caltech as a SURF Fellow. I plan to pursue a PhD in theoretical and computational astrophysics.</p>
-        <p>I also founded and run Georgia Tech's Undergraduate Physics Journal Club, where undergraduates meet each week to discuss papers and present research. Away from physics, I climb, and I manage Georgia Tech's climbing wall.</p>
+        <p>I'm a senior at Georgia Tech studying physics and mathematics. I use general relativistic magnetohydrodynamic (GRMHD) simulations to study how black holes launch relativistic jets and why those jets vary. At Georgia Tech, <a href="https://www.matthewliska.com">Matthew Liska</a> and Christopher Bambic advise my research, and in summer 2026 I worked with <a href="https://comp-relastro.caltech.edu">Elias Most</a> at Caltech as a SURF Fellow. I plan to pursue a PhD in theoretical and computational astrophysics.</p>
+        <p>I also founded and run Georgia Tech's Undergraduate Physics Journal Club, where students meet each week to discuss papers and present research. Away from physics, I climb, and I manage Georgia Tech's climbing wall.</p>
       </section>
 
       <!-- ===================== Research 1: M87* jet ===================== -->
       <section id="jets">
         <p class="eyebrow">Georgia Tech · 2025–present</p>
         <h2>Does the jet of M87* precess or wobble?</h2>
+        <p>M87* is the black hole at the center of the galaxy M87. Radio observations show its jet swinging back and forth on the sky by about 10°, with a period of about 11 years. This has been read as precession: a tilted accretion disk would turn the jet steadily around a cone (<a href="https://ui.adsabs.harvard.edu/abs/2023Natur.621..711C">Cui et al. 2023</a>). The alternative I test is a wobble, in which the jet's direction changes at random, with no tilt needed. Over a record as short as the radio one, a wobble can look like a regular cycle.</p>
         <figure>
           <a href="images/jet-slices-2400.webp" title="Open full size"><picture>
             <source type="image/webp" srcset="images/jet-slices-800.webp 800w, images/jet-slices-1400.webp 1400w" sizes="(min-width: 880px) 704px, calc(100vw - 40px)">
             <img src="images/jet-slices-1400.jpg" srcset="images/jet-slices-800.jpg 800w, images/jet-slices-1400.jpg 1400w" sizes="(min-width: 880px) 704px, calc(100vw - 40px)" width="1400" height="1008" loading="lazy" alt="Three side-by-side slices of a simulated jet rising 3200 gravitational radii from a black hole, showing gas density, magnetic energy density and Lorentz factor. The jet is a narrow, wiggling column of thin, strongly magnetized gas that speeds up with distance.">
           </picture></a>
-          <figcaption>The approaching jet in my magnetically arrested (MAD) simulation, out to 3200 gravitational radii (r<sub>g</sub>) from the black hole, in a slice through its spin axis. Left to right: gas density, magnetic energy density (b<sup>2</sup>) and Lorentz factor. White contours mark the edges of the jet (solid) and of its more strongly magnetized spine (dashed), and gray ticks on the frames mark the range of distances where I measure the jet's direction. In the middle panel, thin lines outline the adaptive-mesh blocks, and the inset magnifies the jet's edge to show individual cells, about 4&nbsp;r<sub>g</sub> across.</figcaption>
+          <figcaption>The approaching jet in our magnetically arrested (MAD) simulation, out to 3200 gravitational radii (r<sub>g</sub>) from the black hole, in a slice through its spin axis. Left to right: gas density, magnetic energy density (b<sup>2</sup>) and Lorentz factor. White contours mark the edges of the jet (solid) and of its more strongly magnetized spine (dashed), and gray ticks on the frames mark the range of distances where I measure the jet's direction. In the middle panel, thin lines outline the adaptive-mesh blocks, and the inset magnifies the jet's edge to show individual cells, about 4&nbsp;r<sub>g</sub> across.</figcaption>
         </figure>
-        <p>Radio observations show the base of M87*'s jet swinging back and forth with a period of about 11 years, which has been interpreted as precession driven by a tilted accretion disk (<a href="https://ui.adsabs.harvard.edu/abs/2023Natur.621..711C">Cui et al. 2023</a>). Using H-AMR (<a href="https://ui.adsabs.harvard.edu/abs/2022ApJS..263...26L">Liska et al. 2022</a>) with hundreds of GPUs on the Aurora supercomputer, I ran two 3D GRMHD simulations of M87-like systems with different amounts of magnetic flux, concentrating resolution in the jets. The larger one reaches about 1.2 billion cells.</p>
+        <p>Using H-AMR (<a href="https://ui.adsabs.harvard.edu/abs/2022ApJS..263...26L">Liska et al. 2022</a>), a GPU-accelerated GRMHD code that refines its grid where the flow needs the most detail, we ran two 3D simulations of a rapidly spinning black hole like M87*, with its accretion disk aligned to the spin, on hundreds of GPUs on the Aurora supercomputer. In one, the disk is magnetically arrested (MAD) throughout: the magnetic field near the black hole is strong enough to hold back the inflowing gas. The other starts weakly magnetized and becomes arrested later. Both concentrate their resolution in the jets, and the MAD run reaches about 1.1 billion cells.</p>
         <figure>
           <a href="images/disk-renders-2400.webp" title="Open full size"><picture>
             <source type="image/webp" srcset="images/disk-renders-800.webp 800w, images/disk-renders-1400.webp 1400w" sizes="(min-width: 880px) 704px, calc(100vw - 40px)">
             <img src="images/disk-renders-1400.jpg" srcset="images/disk-renders-800.jpg 800w, images/disk-renders-1400.jpg 1400w" sizes="(min-width: 880px) 704px, calc(100vw - 40px)" width="1400" height="518" loading="lazy" alt="Three volume renderings of the gas around the black hole. Seen face-on, purple and orange gas spirals in toward the black hole. From the side and from 35 degrees above the disk, the jets' magnetic field lines rise above and below the disk as twisted pale blue strands.">
           </picture></a>
-          <figcaption>Volume renderings of the inner accretion disk and the base of the jets in my MAD simulation, seen face-on with the gas only (left), from the side (middle) and from 35° above the disk (right). Colors show the gas density, from low (blue and purple) to high (orange and white). The pale blue curves are magnetic field lines that thread the jets, traced from just outside the event horizon, and the spinning black hole twists them into helices. Bars mark 10&nbsp;r<sub>g</sub>.</figcaption>
+          <figcaption>Volume renderings of the inner accretion disk and the base of the jets in our MAD simulation, seen face-on with the gas only (left), from the side (middle) and from 35° above the disk (right). Colors show the gas density, from low (blue and purple) to high (orange and white). The pale blue curves are magnetic field lines that thread the jets, traced from just outside the event horizon, and the spinning black hole twists them into helices. Bars mark 10&nbsp;r<sub>g</sub>.</figcaption>
         </figure>
-        <p>To analyze the simulations' petabyte-scale output, I wrote an MPI-parallel pipeline for Oak Ridge National Laboratory's analysis clusters (first Andes, now Riker) that builds mock radio images of the jets and tracks the accretion rate, magnetic flux and jet power over time. I measure the jet's direction in these images the same way it is measured in the radio data, to test whether a jet can produce this signal without precessing. This is my first-author paper with Christopher Bambic and Matthew Liska, now submitted to <em>The Astrophysical Journal</em> (<a href="https://arxiv.org/abs/2612.06406">arXiv:2612.06406</a>).</p>
+        <p>To analyze the simulations' petabyte-scale output, I wrote an MPI-parallel pipeline that makes images of the jets' magnetic energy, a stand-in for their radio emission, and tracks the accretion rate, magnetic flux and jet power over time. It runs on Oak Ridge National Laboratory's analysis clusters, first Andes and now Riker. I measure the jet's direction in one image per simulated year, as the observers did, and test whether a jet that doesn't precess can show the swing and the period seen in M87*.</p>
         <figure class="toy" id="toy">
           <div class="toy-sky">
             <canvas id="toy-jet" aria-hidden="true"></canvas>
@@ -143,8 +145,8 @@
             </div>
           </div>
           <div class="toy-chart">
-            <p class="toy-chart-title">Jet position angle relative to its average, last 22 years</p>
-            <canvas id="toy-trace" role="img" aria-label="Toy model trace of the jet's position angle over the last 22 years in precession mode: a regular 11-year cycle between about plus and minus 7 degrees."></canvas>
+            <p class="toy-chart-title">Jet position angle relative to its average, last 16 years</p>
+            <canvas id="toy-trace" role="img" aria-label="Toy model trace of the jet's position angle over the last 16 years in precession mode: a regular 11-year cycle between about plus and minus 5 degrees."></canvas>
           </div>
           <div class="toy-controls">
             <div class="seg" role="group" aria-label="Model">
@@ -153,7 +155,15 @@
             </div>
             <button type="button" class="toy-play" id="toy-play">Pause</button>
           </div>
-          <figcaption>Toy model, not simulation data. In precession mode the jet swings with a fixed 11-year period. In wobble mode its direction drifts at random, dominated by slow changes. Over a window as long as the radio record, random wobble can mimic a regular cycle, so the two are hard to tell apart. Point at the plot to read off the angle at any time.</figcaption>
+          <figcaption>Toy model, not simulation data. The position angle is the jet's direction on the sky, and ΔPA is its change from the average. In precession mode the jet swings by ±5° with a fixed 11-year period, like M87*'s. In red-noise wobble mode its direction drifts at random, mostly through slow changes. Over 16 years, as long as the radio record, random wobble can mimic a regular cycle, so the two are hard to tell apart. Point at the plot to read off the angle at any time.</figcaption>
+        </figure>
+        <p>In our simulations, the jet's direction swings as much as M87*'s without any precession. In most 16-year stretches it varies by 10° or more, and periods near 11 years show up about as often as in random noise with the same mix of slow and fast changes. Neither run has a period that lasts. M87*'s record does fit a regular cycle unusually well, though: fewer than 1% of our stretches match it in swing, period and closeness of fit together. An apparent period in a 16-year record therefore neither requires nor rules out precession; a longer record would show whether M87*'s period persists. This is my first-author paper with Christopher Bambic and Matthew Liska, submitted to <em>The Astrophysical Journal</em> (<a href="https://arxiv.org/abs/2612.06406">arXiv:2612.06406</a>).</p>
+        <figure>
+          <a href="images/pa-timeseries-2400.webp" title="Open full size"><picture>
+            <source type="image/webp" srcset="images/pa-timeseries-800.webp 800w, images/pa-timeseries-1400.webp 1400w" sizes="(min-width: 880px) 704px, calc(100vw - 40px)">
+            <img src="images/pa-timeseries-1400.png" srcset="images/pa-timeseries-800.png 800w, images/pa-timeseries-1400.png 1400w" sizes="(min-width: 880px) 704px, calc(100vw - 40px)" width="1400" height="956" loading="lazy" alt="Two plots of the simulated jet's direction over about 250 years, one for each run. In both, the yearly points often swing well outside a gray band 10 degrees wide, and only three short stretches are shaded as looking periodic.">
+          </picture></a>
+          <figcaption>The jet's direction on the sky over about 250 years of our two simulations, at the mass of M87*: the run that stays magnetically arrested (top) and the one that starts weakly magnetized (bottom). Each point is the position angle measured in one year of images, minus the run's average, and its error bar shows the spread between three distance ranges along the jet. The gray band, 10° wide, spans the swing reported for M87*. Shading marks 16-year stretches that strongly favor a period of 8.4–14 years, and the dotted line marks when the lower run becomes magnetically arrested.</figcaption>
         </figure>
       </section>
 
@@ -161,35 +171,36 @@
       <section id="time-dilation">
         <p class="eyebrow">Caltech SURF · Summer 2026</p>
         <h2>Time dilation for moving black holes</h2>
+        <p>Gas moves fastest right next to a black hole, so that region limits the time step of the whole simulation. With Elias Most, I developed a numerical form of time dilation for H-AMR (<a href="https://ui.adsabs.harvard.edu/abs/2022ApJS..263...26L">Liska et al. 2022</a>): it artificially slows the gas's evolution near the black hole, so the rest of the grid can take much larger time steps while the time-averaged accretion flow stays the same.</p>
         <figure>
           <video data-autoplay src="media/time-dilation-bhl.mp4" poster="media/time-dilation-bhl-poster.jpg" width="960" height="506" muted loop playsinline controls preload="none" aria-label="Movie of two black hole accretion simulations side by side, without and with time dilation. In both, dark outflows stream away from the black hole as gas flows past it."></video>
-          <figcaption>Bondi–Hoyle–Lyttleton accretion onto a black hole moving at 0.2c through surrounding gas, simulated without time dilation (left) and with it (right). Inside the red circle, which grows and shrinks between 1 and 50&nbsp;r<sub>g</sub> every 707&nbsp;r<sub>g</sub>/c, the gas evolves more slowly. The dashed circle marks the Bondi–Hoyle–Lyttleton radius, 50&nbsp;r<sub>g</sub>.</figcaption>
+          <figcaption>Bondi–Hoyle–Lyttleton accretion onto a black hole moving at 0.2c through surrounding gas, without time dilation (left) and with it (right). The gas inside the red circle evolves more slowly; the circle grows from 1 to 50&nbsp;r<sub>g</sub> and shrinks back every 707&nbsp;r<sub>g</sub>/c, the time light takes to travel 707&nbsp;r<sub>g</sub>. The dashed circle marks the Bondi–Hoyle–Lyttleton radius, 50&nbsp;r<sub>g</sub>, within which the black hole's gravity captures passing gas.</figcaption>
         </figure>
-        <p>Gas moves fastest right next to a black hole, and that region sets the time step for the whole simulation. With Elias Most, I developed time-dilation methods in H-AMR (<a href="https://ui.adsabs.harvard.edu/abs/2022ApJS..263...26L">Liska et al. 2022</a>) that slow the fluid's evolution near the black hole. The rest of the grid can then take much larger time steps while the time-averaged accretion flow stays the same.</p>
+        <p>I tested the method on magnetized Bondi–Hoyle–Lyttleton accretion and extended it from stationary to moving black holes. Using time-dependent boosts and comoving coordinates, I also developed a formulation for orbiting black holes, with binary black hole accretion in mind. Some configurations achieved speedups of about 15×. A paper with Elias Most is in preparation.</p>
         <figure>
           <video data-autoplay src="media/time-dilation-binary.mp4" poster="media/time-dilation-binary-poster.jpg" width="960" height="510" muted loop playsinline controls preload="none" aria-label="Movie of gas around a pair of orbiting black holes, from two runs side by side, without and with time dilation around one hole."></video>
-          <figcaption>Bondi accretion onto a binary black hole, shown in its center-of-mass frame as both holes orbit. The two runs are identical except for time dilation, which is off on the left and on around the primary hole on the right (inside the red circle). The white arrow shows the primary's motion, about 0.11c.</figcaption>
+          <figcaption>Bondi accretion onto a pair of orbiting black holes, seen from their center of mass. The two runs are identical, except that the one on the right slows the gas's evolution inside the red circle around one hole, the primary. The white arrow shows the primary's motion, about 0.11c.</figcaption>
         </figure>
-        <p>I tested the method on magnetized Bondi–Hoyle–Lyttleton accretion and extended it to moving and orbiting black holes using time-dependent boosts and comoving coordinates, with binary black hole accretion in mind. Some configurations achieved speedups of about 15×. A paper with Elias Most is in preparation.</p>
       </section>
 
       <!-- ===================== Research 3: ray tracing (in progress) ===================== -->
       <section id="ray-tracing">
-        <p class="eyebrow">In progress</p>
-        <h2>Ray tracing M87's limb-brightened jet</h2>
+        <p class="eyebrow">Georgia Tech · in progress</p>
+        <h2>Ray tracing the limb-brightened jet of M87*</h2>
+        <p>The jet of M87* is limb-brightened: brighter along its edges than along its axis (<a href="https://ui.adsabs.harvard.edu/abs/2018ApJ...855..128W">Walker et al. 2018</a>). Simulations like ours don't reproduce this yet. One reason is that GRMHD simulations can't predict how much plasma fills the jet's funnel, the low-density channel along its axis, so the codes add gas wherever the density falls below a set minimum.</p>
         <figure>
           <a href="images/jet-profiles-1400.png" title="Open full size"><picture>
             <source type="image/webp" srcset="images/jet-profiles-800.webp 800w, images/jet-profiles-1400.webp 1400w" sizes="(min-width: 880px) 704px, calc(100vw - 40px)">
-            <img src="images/jet-profiles-1400.png" srcset="images/jet-profiles-800.png 800w, images/jet-profiles-1400.png 1400w" sizes="(min-width: 880px) 704px, calc(100vw - 40px)" width="1400" height="731" loading="lazy" alt="M87's jet observed at 15 GHz above a simulated jet at the same resolution, with brightness profiles across the jet at 10 milliarcseconds on the right.">
+            <img src="images/jet-profiles-1400.png" srcset="images/jet-profiles-800.png 800w, images/jet-profiles-1400.png 1400w" sizes="(min-width: 880px) 704px, calc(100vw - 40px)" width="1400" height="731" loading="lazy" alt="The jet of M87* observed at 15 GHz (top) and a simulated jet at the same resolution (bottom), with brightness profiles across each at 10 milliarcseconds on the right: the observed jet peaks at its two edges, the simulated one on its axis.">
           </picture></a>
-          <figcaption>M87's jet at 15&nbsp;GHz (top; MOJAVE, <a href="https://ui.adsabs.harvard.edu/abs/2018ApJS..234...12L">Lister et al. 2018</a>) and the magnetic energy density in a snapshot of my MAD simulation, summed along the line of sight and viewed 17° from the jet axis at the same resolution (bottom; 1&nbsp;mas&nbsp;≈&nbsp;260&nbsp;r<sub>g</sub>). Right: brightness across the jet at 10&nbsp;mas. M87's jet is brightest at its edges, while the simulated magnetic energy peaks on the axis.</figcaption>
+          <figcaption>The jet of M87* at 15&nbsp;GHz (top; MOJAVE, <a href="https://ui.adsabs.harvard.edu/abs/2018ApJS..234...12L">Lister et al. 2018</a>) and the magnetic energy density in a snapshot of our MAD simulation, a stand-in for radio emission, summed along the line of sight and viewed 17° from the jet axis at the same resolution (bottom). Distances are in milliarcseconds (mas); 1&nbsp;mas&nbsp;≈&nbsp;260&nbsp;r<sub>g</sub>. Right: brightness across the jet at 10&nbsp;mas. The observed jet is brightest at its edges, while the simulated magnetic energy peaks on the axis.</figcaption>
         </figure>
-        <p>M87's jet is brighter along its edges than along its axis (<a href="https://ui.adsabs.harvard.edu/abs/2018ApJ...855..128W">Walker et al. 2018</a>), and simulations like mine don't reproduce this yet. One reason is the jet's funnel: GRMHD simulations can't predict how much plasma fills it, so they inject gas wherever the density gets too low.</p>
+        <p>I'm building a backward Monte Carlo ray-tracing code that includes Compton scattering. It follows light from each camera pixel back through curved spacetime to the plasma in our simulations' adaptive grids. Codes with scattering usually send photons forward from the plasma instead, and most of those never reach the camera (<a href="https://ui.adsabs.harvard.edu/abs/2009ApJS..184..387D">Dolence et al. 2009</a>); starting at the camera avoids that waste. I'll use the code to test whether electron–positron pairs, created when photons collide (<a href="https://ui.adsabs.harvard.edu/abs/2021ApJ...907...73W">Wong et al. 2021</a>) and energized by magnetic dissipation, can explain the jet's bright edges.</p>
         <figure class="schematic">
           <a href="images/raytracer.svg" title="Open full size">
           <svg id="raytracer" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" role="img" aria-labelledby="rt-title rt-desc" font-family="'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
             <title id="rt-title">The backward ray tracer I'm building</title>
-            <desc id="rt-desc">A virtual camera on the right traces rays backward toward a black hole with an accretion disk and two jets, drawn over an adaptive grid that is finest along the jet. One ray crosses the jet and picks up the most emission at its bright edges; another scatters off hot gas above the disk and turns toward the jet's edge.</desc>
+            <desc id="rt-desc">Rays are traced backward from a virtual camera on the right toward a black hole with an accretion disk and two jets, drawn over an adaptive grid that is finest along the jet. One ray crosses the jet and collects the most emission at its bright edges; another scatters off hot gas above the disk and turns toward the jet's edge.</desc>
             <defs>
               <clipPath id="rt-scene"><rect x="10" y="0" width="320" height="360"/></clipPath>
               <radialGradient id="rt-grid-fade" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1" gradientTransform="translate(170 185) scale(150 230)"><stop offset="0" stop-color="#fff"/><stop offset="0.6" stop-color="#d9d9d9"/><stop offset="1" stop-color="#000"/></radialGradient>
@@ -219,7 +230,7 @@
             <g fill="none" stroke="#75728a"><path d="M114 28L156 50"/><path d="M229 19L216.5 35"/><path d="M143 221L163 206"/></g>
             <g font-size="15" fill="#4f4d66">
               <text x="110" y="22" text-anchor="end">pair-loaded</text><text x="110" y="39" text-anchor="end">funnel</text>
-              <text x="232" y="24">bright sheath</text>
+              <text x="232" y="24">bright edge</text>
               <text x="140" y="226" text-anchor="end">black hole</text>
               <text x="226" y="226">accretion disk</text>
               <text x="500" y="286" text-anchor="middle">virtual camera</text>
@@ -232,9 +243,8 @@
             </g>
           </svg>
           </a>
-          <figcaption>The backward Monte Carlo ray tracer I'm building. Rays start at the pixels of a virtual camera and are traced back through the simulation's adaptive grid, picking up emission and absorption along the way. The dots on the upper ray mark the emission it collects, which is strongest at the jet's bright edges. At each sampled Compton scattering, a ray takes a new direction and statistical weight.</figcaption>
+          <figcaption>Schematic of the backward Monte Carlo ray tracer I'm building. Rays start at the pixels of a virtual camera and are traced back through the simulation's adaptive grid, gaining light from emission and losing it to absorption along the way. The dots on the upper ray mark the emission it collects, which is strongest at the jet's bright edges. At each Compton scattering, placed at random by the Monte Carlo method, the ray takes a new direction and a new weight, which sets how much it contributes to the pixel.</figcaption>
         </figure>
-        <p>I'm building a backward Monte Carlo ray-tracing code that follows light from each camera pixel back through curved spacetime, including Compton scattering, to the plasma in my simulations' adaptive grids. Codes that include scattering usually send photons forward from the plasma instead, so most never reach the camera (<a href="https://ui.adsabs.harvard.edu/abs/2009ApJS..184..387D">Dolence et al. 2009</a>). I'll use the code to test whether electron–positron pairs, created when photons collide (<a href="https://ui.adsabs.harvard.edu/abs/2021ApJ...907...73W">Wong et al. 2021</a>) and energized by magnetic dissipation, can explain the jet's bright edges.</p>
       </section>
 
       <!-- ===================== Publications ===================== -->
@@ -297,15 +307,15 @@
         <ul class="entries">
           <li>
             <p class="name">Time dilation in H-AMR <span class="tag">Caltech SURF · 2026</span></p>
-            <p class="desc">Time-dilation methods for H-AMR, the GPU-accelerated GRMHD code with adaptive mesh refinement. They slow the gas's evolution near the black hole so the rest of the grid can take larger time steps. I implemented them for stationary and moving black holes and developed a formulation for orbiting ones. The runs were on TACC's Frontera and Vista.</p>
+            <p class="desc">Numerical time dilation for H-AMR, described in the <a href="#time-dilation">time-dilation section</a>. I implemented it for stationary and moving black holes and developed a formulation for orbiting ones. The runs were on TACC's Frontera and Vista.</p>
           </li>
           <li>
-            <p class="name">M87 jet analysis pipeline <span class="tag">Georgia Tech · 2025–present</span></p>
-            <p class="desc">MPI-parallel Python (mpi4py) for petabyte-scale H-AMR output, running on Oak Ridge's analysis clusters. It builds mock radio images of the jets and measures their direction and shape, along with the accretion rate, magnetic flux and jet power.</p>
+            <p class="name">M87* jet analysis pipeline <span class="tag">Georgia Tech · 2025–present</span></p>
+            <p class="desc">An MPI-parallel Python code (mpi4py) for petabyte-scale H-AMR output, running on Oak Ridge's analysis clusters. It makes images of the jets' magnetic energy, a stand-in for their radio emission, and measures the jets' direction and shape, along with the accretion rate, magnetic flux and jet power.</p>
           </li>
           <li>
-            <p class="name">Backward Monte Carlo ray tracer <span class="tag">In progress</span></p>
-            <p class="desc">Traces light from each camera pixel back through curved spacetime and the simulation's adaptive grid, including Compton scattering. See the ray-tracing section above.</p>
+            <p class="name">Backward Monte Carlo ray tracer <span class="tag">Georgia Tech · in progress</span></p>
+            <p class="desc">Traces light from each camera pixel back through curved spacetime and the simulation's adaptive grid, including Compton scattering. More in the <a href="#ray-tracing">ray-tracing section</a>.</p>
           </li>
         </ul>
         <ul class="rows skills">
@@ -318,7 +328,7 @@
       <!-- ===================== Contact ===================== -->
       <section id="contact">
         <h2>Contact</h2>
-        <p>Email is the best way to reach me, at <a href="mailto:ggerpen3@gatech.edu">ggerpen3@gatech.edu</a> or <a href="mailto:grantvangerpen@gmail.com">grantvangerpen@gmail.com</a>. My <a href="cv.pdf">CV</a> has more detail, including coursework and technical skills. I'm also on <a href="https://www.linkedin.com/in/grant-van-gerpen-74b681281/" rel="me">LinkedIn</a>.</p>
+        <p>Email me at <a href="mailto:ggerpen3@gatech.edu">ggerpen3@gatech.edu</a> or <a href="mailto:grantvangerpen@gmail.com">grantvangerpen@gmail.com</a>. My <a href="cv.pdf">CV</a> has more detail, including coursework and technical skills. I'm also on <a href="https://www.linkedin.com/in/grant-van-gerpen-74b681281/" rel="me">LinkedIn</a>.</p>
       </section>
 
       <p class="updated">Last updated December 2026</p>
